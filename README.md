@@ -1,4 +1,4 @@
-# showcase-nestjs-vue-events
+# nestjs-vue-events
 
 > A full-stack event management and attendee registration platform featuring NestJS 10, TypeORM with PostgreSQL, and a reactive Vue 3 SPA styled with Tailwind CSS.
 
@@ -8,13 +8,13 @@
 
 ## 📌 Architecture & Overview
 
-`nestjs-events` is a decoupled full-stack platform designed to manage community events, schedules, venue details, and attendee registrations. It couples a robust NestJS 10 backend API with a Vue 3 single-page application.
+`nestjs-vue-events` is a decoupled full-stack platform designed to manage community events, schedules, venue details, and attendee registrations. It couples a robust NestJS 10 backend API with a Vue 3 single-page application.
 
 The backend leverages TypeORM to model complex relational interactions between events, organizers, attendees, and user credentials on PostgreSQL. The Vue 3 frontend coordinates view rendering via Vue Router 4, Axios HTTP abstraction, and Tailwind CSS component styling.
 
 ```
 +-------------------------------------------------------------------------+
-|                              nestjs-events                              |
+|                            nestjs-vue-events                            |
 |                                                                         |
 |  [ User Browser ]                                                       |
 |         |                                                               |
